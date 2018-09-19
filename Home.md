@@ -1,2 +1,2 @@
 * [[繁中]. BullsAndCows(幾A 幾B) 遊戲說明](https://github.com/kirinchen/BullsAndCows.ETH/wiki/%5B%E7%B9%81%E4%B8%AD%5D.-BullsAndCows(%E5%B9%BEA-%E5%B9%BEB)-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E)
-* 
+* [[简中]. BullsAndCows(几A 几B) 游戏说明](https://github.com/kirinchen/BullsAndCows.ETH/wiki/%5B%E7%AE%80%E4%B8%AD%5D.-BullsAndCows(%E5%87%A0A-%E5%87%A0B)-%E6%B8%B8%E6%88%8F%E8%AF%B4%E6%98%8E)
