@@ -30,8 +30,11 @@ this is maximum reply fee (%)
 The minimum fee for the reply answer.
 
 ### The Game Name
-The vendor can decide  the game name.
+The vendor can decide the game name.
 
-
+# The room removed
+Basically, the game will not be closed, but it below situation will be closed.
+* The next round initial prize less than _Max charge for Answering_
+* The next round initial prize less than 0.5 ETH
 
 
