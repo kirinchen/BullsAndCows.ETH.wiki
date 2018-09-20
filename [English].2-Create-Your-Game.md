@@ -27,7 +27,10 @@ it is an initial prize of the pool,  the minimum value is 0.5 ETH; this prize is
 this is maximum reply fee (%)
 
 ### Minimum fee of Answering(ETH)
-The minimum fee of the reply answer .
+The minimum fee for the reply answer.
+
+### The Game Name
+The vendor can decide  the game name.
 
 
 
