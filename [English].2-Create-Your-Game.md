@@ -8,5 +8,27 @@ You can decide your answer combination , you can use : 0-9, a-z / 0-9 a-z / 0-9 
 ### Answer length:
 You can decide answer length, it is the difficulty for the more the number.
 
-### Pre-answer bonus rate(%)
+### Pre-answer bonus ratio(%)
 The vendor can decide the percentage of the bonus for the later participated.
+
+### Vendor bonus ratio(%)
+The Vendor can get the percentage of the answer fee.
+
+### Answer cost growth ratio(%)
+The cost of each question will increase by this rate.
+
+### Next round prize initial ratio(%)
+The ratio of the final prize, it is used the next round initial prize.
+
+### Initial Prize (ETH)
+it is an initial prize of the pool,  the minimum value is 0.5 ETH; this prize is provided by the owner.
+
+### Max charge for Answering(%)
+this is maximum reply fee (%)
+
+### Minimum fee of Answering(ETH)
+The minimum fee of the reply answer .
+
+
+
+
