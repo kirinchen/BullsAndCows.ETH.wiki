@@ -4,5 +4,7 @@ Here, you can see the results of your own guess or other players, as shown below
 
 This is explained the result row :
 * Bull (A) Cow (B): This is this guess of the result.
-* normal result
-see NO.1 row.
+* normal result :+1: see NO.1 row.
+* Hidden Result : any new reply just hide 5 minutes(see row of NO.2)
+* Sell Result(Reply): you can sell your reply to someone. so other player doesn't see this reply . see row of NO.3
+* Buy Result(Reply):  you can pay the fee to open _Sell Result_ (see row of NO.4)
